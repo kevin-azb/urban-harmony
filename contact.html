@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Harmony Initiative - Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1 class="logo">Urban Harmony Initiative</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="mission.html">Mission</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div class="section-header">
+                <span class="section-label">Collaborate With Us</span>
+                <h2>Let’s co-create the next chapter of resilient African cities.</h2>
+                <p class="page-intro">Whether you’re a community leader, policymaker, creative, or student, I’d love to explore how we can partner on sustainable urban development initiatives.</p>
+            </div>
+        </section>
+
+        <section class="section-shell">
+            <div class="contact-wrapper">
+                <div>
+                    <form id="contactForm">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="How can we collaborate?">
+
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" placeholder="Share your idea, question, or project details." required></textarea>
+
+                        <label for="interest">
+                            <input type="checkbox" id="interest" name="interest">
+                            I'm interested in volunteering for urban projects.
+                        </label>
+
+                        <button class="btn btn-primary" type="submit">Send Message</button>
+                        <div id="successMessage" style="display: none; color: #0f766e; font-weight: 600;">
+                            Thank you! Your message has been received. I'll respond within 48 hours.
+                        </div>
+                    </form>
+                </div>
+                <aside class="contact-details">
+                    <h3>Direct Contact</h3>
+                    <ul>
+                        <li>
+                            <span>Location</span>
+                            Kigali, Rwanda · Port Louis, Mauritius
+                        </li>
+                        <li>
+                            <span>Email</span>
+                            <a href="mailto:your.email@alche.edu">k.ikuzwe1@alustudent.com</a>
+                        </li>
+                        <li>
+                            <span>Phone</span>
+                            +250 795 063 483
+                        </li>
+                        <li>
+                            <span>Office Hours</span>
+                            Monday – Friday · 09:00 – 17:00 CAT
+                        </li>
+                    </ul>
+                    <div class="map-embed">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=80" alt="Aerial photo of a vibrant city with green rooftops and streets.">
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Urban Harmony Initiative. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            document.getElementById('successMessage').style.display = 'block';
+            this.reset();
+            window.scrollTo({ top: this.offsetTop - 120, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
